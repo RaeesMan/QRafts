@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>QRafts Stickers — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- Swiper CSS if using sliders -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+  <!-- Custom Light Mode CSS -->
+  <link rel="stylesheet" href="css/custom-light.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header dark-header">
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/arct-icon.png" alt="QRafts" class="brand-mark">
+          <span class="brand-name">QRafts Stickers</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="checkout.html">Checkout</a>
+        </nav>
+
+        <!-- Mini cart trigger -->
+        <button id="cart-trigger" class="cart-trigger">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section hero-dark">
+    <div class="container hero-inner" style="display:flex; flex-wrap:wrap; align-items:center; gap:30px;">
+      <div class="hero-copy" style="flex:1; min-width:280px;">
+        <h1>Custom stickers that tell your story</h1>
+        <p class="lead">High-quality vinyl stickers, fast turnaround, and effortless ordering. Perfect for brands, events and personal projects.</p>
+        <a href="shop.html" class="btn btn-cta">Shop Stickers</a>
+      </div>
+      <div class="hero-media" style="flex:1; min-width:280px; text-align:center;">
+        <img src="images/banner-image-1.jpg" alt="Stickers on laptops" class="hero-image" style="width:100%; border-radius:12px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section dark-section">
+    <div class="container">
+      <div class="features-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;">
+        <article class="feature-card" style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+          <img src="images/banner-image-2.jpg" alt="" class="feature-img" style="width:100%; border-radius:10px;">
+          <h3>Fast Print & Ship</h3>
+          <p>Quality prints ready in days, shipped anywhere in South Africa.</p>
+        </article>
+
+        <article class="feature-card" style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+          <img src="images/banner-image-3.jpg" alt="" class="feature-img" style="width:100%; border-radius:10px;">
+          <h3>Custom Sizes</h3>
+          <p>Round, square, die-cut — you name it, we craft it.</p>
+        </article>
+
+        <article class="feature-card" style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+          <img src="images/banner-image-4.jpg" alt="" class="feature-img" style="width:100%; border-radius:10px;">
+          <h3>Eco Materials</h3>
+          <p>Durable, weatherproof vinyl with eco-conscious options.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Product Section -->
+  <section class="product-preview dark-section">
+    <div class="container">
+      <h2 class="section-title">Featured Stickers</h2>
+      <div class="product-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;">
+        <div class="product-card" style="background:#ffffff; padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); text-align:center;">
+          <img src="images/product-item-1.jpg" alt="Sticker 1" style="width:100%; border-radius:10px;">
+          <h4>Sticker Name 1</h4>
+          <p class="price">R25</p>
+          <button class="btn btn-sm add-to-cart" data-name="Sticker Name 1" data-price="25">Add to cart</button>
+        </div>
+        <div class="product-card" style="background:#ffffff; padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); text-align:center;">
+          <img src="images/product-item-2.jpg" alt="Sticker 2" style="width:100%; border-radius:10px;">
+          <h4>Sticker Name 2</h4>
+          <p class="price">R30</p>
+          <button class="btn btn-sm add-to-cart" data-name="Sticker Name 2" data-price="30">Add to cart</button>
+        </div>
+        <div class="product-card" style="background:#ffffff; padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); text-align:center;">
+          <img src="images/product-item-3.jpg" alt="Sticker 3" style="width:100%; border-radius:10px;">
+          <h4>Sticker Name 3</h4>
+          <p class="price">R35</p>
+          <button class="btn btn-sm add-to-cart" data-name="Sticker Name 3" data-price="35">Add to cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer dark-footer" style="background:#f3f4f6; color:#6b7280; text-align:center; padding:28px 0; border-top:1px solid #e5e7eb;">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="brand-credits">
+          <img src="images/arct-icon.png" alt="QRafts" class="footer-logo">
+          <p>QRafts Stickers — handcrafted vinyl stickers.</p>
+        </div>
+        <div class="footer-links">
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+        <div class="footer-copy">
+          <p>&copy; 2025 QRafts Stickers. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.min.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+</html>

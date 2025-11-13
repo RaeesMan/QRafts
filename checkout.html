@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Checkout — QRafts Stickers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- Light mode CSS -->
+  <link rel="stylesheet" href="css/custom-light.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header dark-header">
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/arct-icon.png" alt="QRafts" class="brand-mark">
+          <span class="brand-name">QRafts Stickers</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="checkout.html">Checkout</a>
+        </nav>
+        <button id="cart-trigger" class="cart-trigger">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Checkout Area -->
+  <main class="container checkout-area dark-section">
+    <h1>Checkout</h1>
+
+    <!-- Order Summary -->
+    <section class="order-summary">
+      <h2>Your Order</h2>
+      <div id="checkout-cart-items">Your cart is empty.</div>
+      <p class="order-total">Total: <span id="checkout-total">R0</span></p>
+    </section>
+
+    <!-- Checkout Form -->
+    <section class="checkout-form">
+      <form id="checkout-form">
+        <label for="email">Email for confirmation</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <button type="submit" class="btn btn-cta">Submit Order</button>
+      </form>
+    </section>
+
+    <div id="checkout-message" class="checkout-message" aria-hidden="true"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer dark-footer">
+    <div class="container">
+      <p>&copy; 2025 QRafts Stickers</p>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.min.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+</html>

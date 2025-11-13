@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact — QRafts Stickers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- Light mode CSS -->
+  <link rel="stylesheet" href="css/custom-light.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header dark-header">
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/arct-icon.png" alt="QRafts" class="brand-mark">
+          <span class="brand-name">QRafts Stickers</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="checkout.html">Checkout</a>
+        </nav>
+        <button id="cart-trigger" class="cart-trigger">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="contact-hero hero-dark">
+    <div class="container" style="text-align:center;">
+      <h1>Contact Us</h1>
+      <p class="lead">Questions or custom orders? Reach out.</p>
+    </div>
+  </section>
+
+  <!-- Main Contact Area -->
+  <main class="container dark-section contact-section">
+    <div class="contact-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;">
+
+      <!-- Contact Form -->
+      <form class="contact-form" action="mailto:info@qrafts.co.za" method="POST" enctype="text/plain" style="display:flex; flex-direction:column; gap:12px;">
+        <input name="name" type="text" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Your email" required>
+        <textarea name="message" rows="6" placeholder="Your message" required></textarea>
+        <button class="btn btn-cta" type="submit">Send Message</button>
+      </form>
+
+      <!-- Contact Info -->
+      <aside class="contact-info" style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:info@qrafts.co.za">info@qrafts.co.za</a></p>
+        <p>Phone: +27 21 555 0123</p>
+        <p>Location: Cape Town, South Africa</p>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer dark-footer" style="text-align:center;">
+    <div class="container"><p>&copy; 2025 QRafts Stickers</p></div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.min.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+</html>

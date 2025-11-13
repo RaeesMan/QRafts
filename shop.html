@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Shop — QRafts Stickers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- Swiper CSS if needed -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+  <!-- Custom Light Mode CSS -->
+  <link rel="stylesheet" href="css/custom-light.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header dark-header">
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/arct-icon.png" alt="QRafts" class="brand-mark">
+          <span class="brand-name">QRafts Stickers</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="checkout.html">Checkout</a>
+        </nav>
+        <button id="cart-trigger" class="cart-trigger">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="shop-hero hero-dark" style="background:#f9fafb; padding:60px 0; text-align:center;">
+    <div class="container">
+      <h1>Our Stickers</h1>
+      <p class="lead">Browse by category or pick a featured design.</p>
+    </div>
+  </section>
+
+  <!-- Main Shop Content -->
+  <main class="container shop-content dark-section" style="display:flex; flex-wrap:wrap; gap:30px; margin-top:40px;">
+
+    <!-- Products Column -->
+    <div class="products-column" style="flex:3; min-width:280px;">
+      <div class="product-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;">
+
+        <!-- Product Card 1 -->
+        <div class="product-card" style="background:#ffffff; padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); text-align:center;">
+          <img src="images/product-item-1.jpg" alt="Sticker 1" style="width:100%; border-radius:10px;">
+          <div class="product-meta">
+            <h4>Sticker Name 1</h4>
+            <p class="price">R25</p>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary add-to-cart" data-name="Sticker Name 1" data-price="25">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="product-card" style="background:#ffffff; padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); text-align:center;">
+          <img src="images/product-item-2.jpg" alt="Sticker 2" style="width:100%; border-radius:10px;">
+          <div class="product-meta">
+            <h4>Sticker Name 2</h4>
+            <p class="price">R30</p>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary add-to-cart" data-name="Sticker Name 2" data-price="30">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="product-card" style="background:#ffffff; padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); text-align:center;">
+          <img src="images/product-item-3.jpg" alt="Sticker 3" style="width:100%; border-radius:10px;">
+          <div class="product-meta">
+            <h4>Sticker Name 3</h4>
+            <p class="price">R35</p>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary add-to-cart" data-name="Sticker Name 3" data-price="35">Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Sidebar Column -->
+    <aside class="sidebar-column" style="flex:1; min-width:220px; display:flex; flex-direction:column; gap:20px;">
+      <!-- Mini Cart -->
+      <div class="mini-cart" id="mini-cart" style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <h3>Cart</h3>
+        <div id="mini-cart-items" class="mini-cart-items">Your cart is empty.</div>
+        <div class="mini-cart-total">Total: <span id="mini-cart-total">R0</span></div>
+        <div class="mini-cart-actions">
+          <a href="checkout.html" class="btn btn-secondary">Go to Checkout</a>
+        </div>
+      </div>
+
+      <!-- Info Box -->
+      <div class="info-box" style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <h4>Need help?</h4>
+        <p>Email <a href="mailto:info@qrafts.co.za">info@qrafts.co.za</a></p>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer dark-footer" style="background:#f3f4f6; color:#6b7280; text-align:center; padding:28px 0; border-top:1px solid #e5e7eb;">
+    <div class="container"><p>&copy; 2025 QRafts Stickers</p></div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.min.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+</html>
